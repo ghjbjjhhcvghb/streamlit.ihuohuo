@@ -13383,3 +13383,34 @@ Stacktrace:
 #25 0x7b4d79cabdeb <unknown>
 #26 0x7b4d79d3f4dc <unknown>
 
+[2026-12-05 04:51:21] 错误：Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5c939ed1187a <unknown>
+#1 0x5c939e4fcf75 <unknown>
+#2 0x5c939e4f8772 <unknown>
+#3 0x5c939e4ed041 <unknown>
+#4 0x5c939e4ee493 <unknown>
+#5 0x5c939e4ed370 <unknown>
+#6 0x5c939e4ece9f <unknown>
+#7 0x5c939e4ecbae <unknown>
+#8 0x5c939e4eb18c <unknown>
+#9 0x5c939e4eb5d0 <unknown>
+#10 0x5c939e4fff21 <unknown>
+#11 0x5c939e57b0ab <unknown>
+#12 0x5c939e57b003 <unknown>
+#13 0x5c939e57a911 <unknown>
+#14 0x5c939e535147 <unknown>
+#15 0x5c939e53445e <unknown>
+#16 0x5c939e534f31 <unknown>
+#17 0x5c939ecd31ac <unknown>
+#18 0x5c939ecd19eb <unknown>
+#19 0x5c939ecbc6d8 <unknown>
+#20 0x5c939ecd261a <unknown>
+#21 0x5c939eca4fb9 <unknown>
+#22 0x5c939ecfaff8 <unknown>
+#23 0x5c939ecfb195 <unknown>
+#24 0x5c939ed10142 <unknown>
+#25 0x7a4d992abdeb <unknown>
+#26 0x7a4d9933f4dc <unknown>
+
